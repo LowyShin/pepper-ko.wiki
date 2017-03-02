@@ -4,5 +4,5 @@ Service Page : http://giip.littleworld.net
 * [[Introduction|Introduction]]
 
 * [[Version History]]
-* [Contact Us](https://github.com/LowyShin/pepper/wiki/Contact-Us)
+* [[Contact Us]]
 * [[Other Languages]]
