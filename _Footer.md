@@ -10,3 +10,5 @@ Other Languages
 
 
 * [[Contact Us]]
+
+Powered by [giip](https://github.com/LowyShin/giip/wiki).
