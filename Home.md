@@ -10,5 +10,7 @@ Collaborator로 활동하시면 향후 다양한 지원 프로그램을 받으�
 
 choregraphe를 다운받으실 때 해당 페이지에 있는 Product Key를 저장해서 설치후 붙여넣으시기 바랍니다. 
 (654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45)
+
 프로덕트 키는 아래의 공식 다운로드 페이지 링크에 있습니다.
+
 https://developer.softbankrobotics.com/us-en/downloads/pepper
