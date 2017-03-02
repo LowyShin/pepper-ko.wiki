@@ -1,5 +1,3 @@
-Service Page : http://giip.littleworld.net
-
 * [[Home]]
 * [[Introduction|Introduction]]
 
